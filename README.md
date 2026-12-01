@@ -1,11 +1,11 @@
 - 👋 Hi, I’m Akshay Yewle 
-- 🧑‍💻 Data Analyst | Data Scientist | Business Analyst | Technology R&D |
-- ⚒️ Data Tools: | Python | SQL | Excel | VSCode |
+- 🧑‍💻 Data Analyst | Technology R&D |
+- ⚒️ Data Tools: | Python | SQL | Excel | VSCode | Git |
 - 🪙 Business Intelligence: | PowerBI | Tableau | DAX |
 - 🤖 Machine Learning:| Tensorflow | Sklearn | OpenCV | Rasterio |
-- 📀 Database Systems: | SQLite | PostgreSQL | Microsoft SQL | MongoDB | Azure Databricks |
-- 🌩️ Cloud Services: | Azure |
-- ⚙️ Domains: | Business Analytics | Machine Vision | Data Analytics | Machine Learning | AI | Geospatial 
+- 📀 Database Systems: | PostgreSQL | Microsoft SQL |
+- 🌩️ Cloud Services: | Azure | Microsoft Fabric | Databricks |
+- ⚙️ Domains: | Business Analytics | Machine Vision | Data Analytics | Machine Learning | AI | Geospatial | Manufacturing | Engineering | 
 - 📨 Email: akshayyewle@gmail.com
 
 **Social Media**
