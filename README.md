@@ -5,7 +5,8 @@
 - 🤖 Machine Learning:| Tensorflow | Sklearn | OpenCV | Rasterio |
 - 📀 Database Systems: | PostgreSQL | Microsoft SQL |
 - 🌩️ Cloud Services: | Azure | Microsoft Fabric | Databricks |
-- ⚙️ Domains: | Business Analytics | Machine Vision | Data Analytics | Machine Learning | AI | Geospatial | Manufacturing | Engineering | 
+- ⚙️ Domains: | Data Analytics | Business Analytics | Machine Learning | AI | LLM |
+              | Manufacturing & Supply Chain| Engineering | 
 - 📨 Email: akshayyewle@gmail.com
 
 **Social Media**
