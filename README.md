@@ -14,12 +14,12 @@
 ![](https://komarev.com/ghpvc/?username=akshayyewle&color=dc143c&style=flat-square&label=PROFILE+VIEWS)
 
 # **Portfolio Projects**
-- [***Marketing Campaign Analysis***](https://github.com/akshayyewle/Portfolio-20261201-DCS-Robinhood):
-  > for Robinhood themed marketing data comprising of signup & ad spend data
-- [***Retail Sales Analytics***](https://github.com/akshayyewle/Portfolio-20261129-DCS-Wayfair)
-
+- [***Wayfair* - Retail Sales Analytics***](https://github.com/akshayyewle/Portfolio-20261129-DCS-Wayfair)
   > for Wayfair themed sales data comprising of customers, products, orders & product review data.
-  
+- [***Robinhood* - Marketing Campaign Analysis***](https://github.com/akshayyewle/Portfolio-20261201-DCS-Robinhood):
+  > for Robinhood themed marketing data comprising of signup & ad spend data
+- [***American* - Flight Delay Analysis***] (https://github.com/akshayyewle/Portfolio-20261206-DCS-AmericanAirlines-FlightDelayAnalysis)
+- [***Peloton* - Customer Churn Analysis***] (https://github.com/akshayyewle/Portfolio-20261224-DCS-Peloton-CustomerChurnAnalysis)
 - ***Power BI Dashboard***: 
 
 <!---
